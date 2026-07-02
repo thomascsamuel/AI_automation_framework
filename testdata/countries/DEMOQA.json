@@ -1,0 +1,8 @@
+{
+  "name": "DemoQA Practice Form",
+  "code": "DEMOQA",
+  "url": {
+    "sit": "https://demoqa.com/automation-practice-form",
+    "uat": "https://demoqa.com/automation-practice-form"
+  }
+}

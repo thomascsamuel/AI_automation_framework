@@ -1,0 +1,46 @@
+{
+  "first_name": {
+    "sit": "Thomas",
+    "uat": "Thomas"
+  },
+  "last_name": {
+    "sit": "Cs",
+    "uat": "Cs"
+  },
+  "email": {
+    "sit": "thomas.cs@example.com",
+    "uat": "thomas.cs@example.com"
+  },
+  "gender": {
+    "sit": "Male",
+    "uat": "Male"
+  },
+  "mobile": {
+    "sit": "0123456789",
+    "uat": "0123456789"
+  },
+  "date_of_birth": {
+    "sit": "15 Jan 1990",
+    "uat": "15 Jan 1990"
+  },
+  "subjects": {
+    "sit": "Maths",
+    "uat": "Maths"
+  },
+  "hobbies": {
+    "sit": "Sports",
+    "uat": "Sports"
+  },
+  "address": {
+    "sit": "123 Test Street, Singapore",
+    "uat": "123 Test Street, Singapore"
+  },
+  "state": {
+    "sit": "NCR",
+    "uat": "NCR"
+  },
+  "city": {
+    "sit": "Delhi",
+    "uat": "Delhi"
+  }
+}
